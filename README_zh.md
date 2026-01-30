@@ -37,10 +37,11 @@ test/testfwk/testfwk_cangjie_wrapper
 ├── figures         # 存放README架构图
 ├── kit             # 仓颉测试框架kit化代码
 │   └── TestKit     # 测试框架kit模块
-└── ohos            # 仓颉测试框架接口实现
+├── ohos            # 仓颉测试框架接口实现
 │   └── ui_test     # UI测试框架实现
-└── test            # 测试用例
-    └── uitest  # UI测试框架测试用例
+├── test            # 测试用例
+|    └── uitest  # UI测试框架测试用例
+└── docs            # API文档
 ```
 
 ## 使用说明
@@ -49,7 +50,7 @@ test/testfwk/testfwk_cangjie_wrapper
 
 - UI测试框架。
 
-UI测试相关的接口请参见[UI测试API文档](https://gitcode.com/openharmony-sig/arkcompiler_cangjie_ark_interop/blob/master/doc/API_Reference/source_zh_cn/apis/TestKit/cj-apis-ui_test.md)，相关开发指导请参见[自动化测试框架使用指南](https://gitcode.com/openharmony-sig/arkcompiler_cangjie_ark_interop/blob/master/doc/Dev_Guide/source_zh_cn/application-test/cj-arkxtest-guidelines.md)。
+UI测试相关的接口请参见[UI测试API文档](./docs/zh_cn/cj-apis-ui_test.md)，相关开发指导请参见[自动化测试框架使用指南](./docs/zh_cn/cj-arkxtest-guidelines.md)。Ability自动化测试与生命周期监控相关接口请参见[Ability 测试与监控 API 文档](./docs/zh_cn/cj-apis-ability_delegator_registry.md)。
 
 ## 约束
 

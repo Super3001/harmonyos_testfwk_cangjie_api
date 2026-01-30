@@ -39,10 +39,11 @@ test/testfwk/testfwk_cangjie_wrapper
 ├── figures         # architecture pictures
 ├── kit             # Cangjie test framework kit code
 │   └── TestKit     # Test framework kit module
-└── ohos            # Cangjie test framework interface implementation
+├── ohos            # Cangjie test framework interface implementation
 │   └── ui_test     # UI test framework implementation
-└── test            # Cangjie test framework test cases
-    └── uitest  # UI test framework test cases
+├── test            # Cangjie test framework test cases
+|   └── uitest  # UI test framework test cases
+└── docs            # API documentation
 ```
 
 ## Usage
@@ -51,7 +52,7 @@ The testfwk_testfwk_cangjie_wrapper currently provides the following functions:
 
 - UiTest.
 
-For UI test related APIs, please refer to [ohos.ui_test (UI Testing)](https://gitcode.com/openharmony-sig/arkcompiler_cangjie_ark_interop/blob/master/doc/API_Reference/source_en/apis/TestKit/cj-apis-ui_test.md). For related guidelines, please refer to [Automated Test Framework Usage Guide](https://gitcode.com/openharmony-sig/arkcompiler_cangjie_ark_interop/blob/master/doc/Dev_Guide/source_en/application-test/cj-arkxtest-guidelines.md).
+For UI test related APIs, please refer to [ohos.ui_test (UI Testing)](./docs/en/cj-apis-ui_test.md). For related guidelines, please refer to [Automated Test Framework Usage Guide](./docs/en/cj-arkxtest-guidelines.md). For Ability automated testing and lifecycle monitoring related APIs, please refer to [ohos.ability_delegator_registry (Ability Testing and Monitoring)](./docs/en/cj-apis-ability_delegator_registry.md).
 
 ## Constraints
 
